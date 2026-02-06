@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: rgb(158, 85, 226);
+    color: #fff;
+    border-bottom: 16px solid blueviolet;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+nav li {
+    display: inline;
+    padding: 8px;
+    cursor: pointer;
+}
+
+#logo {
+    height: 100px;
+}
+
+.container-flex {
+    display: flex;
+}
+
+body{
+    background-color: rgb(219, 190, 247);
+}
+
+#sobre-a-loja img {
+    max-width: 400px;
+    margin-right: 24px;
+}
+
+#sobre-a-loja p {
+    font-size: 20px;
+}
+
+section {
+    padding: 32px 0;
+}
+
+#sobre h2 {
+    margin-bottom: 58px;
+    color: rgb(158, 85, 226);
+    border-bottom: 2px solid rgb(158, 85, 226);
+    font-style: italic;
+}
+
+h2 {
+    color: rgb(82, 27, 133);
+    border-bottom: 2px solid rgb(82, 27, 133);
+    margin-bottom: 16px;
+}
+
+.produtos {
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.produtos li {
+    margin-bottom: 24px;
+    list-style: none;
+    max-width: 22%;
+}
+
+.produtos li img {
+    max-width: 100%;
+}
+
+.produtos li h3 {
+    margin: 16px 0;
+    color:rgb(59, 17, 99);
+    font-size: 20;
+    font-weight: bold;
+}
+
+
+
+.produtos li button {
+    display: block;
+    width: 100%;
+    padding: 8px 0;
+    border: none;
+    background-color: rgb(78, 197, 141);
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+    margin-top: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 640px) {
+    .conteúdo {
+        display:block;
+    }
+
+    #sobre-a-loja img {
+        max-width: 100%;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+    .container-flex {
+    display: block;
+    }
+    
+    .produtos li {
+        max-width: 100%;
+    }
+}
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+    .conteúdo {
+        display:block;
+    }
+
+    #sobre-a-loja img {
+        max-width: 100%;
+    }
+
+    .container {
+        max-width: 90%;
+    }
+    .container-flex {
+    display: block;
+    }
+
+    .produtos {
+        display: flex;
+    }
+
+    .produtos li {
+        max-width: 48%;
+        margin: 4px;
+    }
+}
